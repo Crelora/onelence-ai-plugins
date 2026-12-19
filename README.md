@@ -19,9 +19,9 @@ Plugins that bring [OneLence](https://onelence.com), the growth operating system
 - Cursor: `.cursor-plugin/`
 - Codex: `.codex-plugin/` and `.agents/plugins/marketplace.json`
 
-**Antigravity**: install OneLence from the Antigravity Marketplace, or from a clone of this repository with `agy plugin install ./plugins/onelence`. Antigravity reads `.antigravity-plugin/plugin.json` and `mcp_config.json`.
+**Antigravity**: install OneLence from the Antigravity Marketplace, or install the `plugins/onelence` folder of this repository as a local plugin. Antigravity reads `.antigravity-plugin/plugin.json` and `mcp_config.json`.
 
-**Any MCP client**: add the remote server `https://mcp.onelence.com` and sign in when prompted. Clients that only start local servers can run `npx -y onelence@0.1.1 mcp`.
+**Any MCP client**: add the remote server `https://mcp.onelence.com` and sign in when prompted. Clients that only start local servers can use the [onelence CLI](https://www.npmjs.com/package/onelence) as a local bridge; its npm page explains how to install and run it.
 
 ## Layout
 

@@ -2,7 +2,7 @@
   "$schema": "https://antigravity.google/schemas/v1/plugin.json",
   "name": "onelence",
   "displayName": "OneLence",
-  "version": "1.0.3",
+  "version": "1.0.4",
   "description": "Marketing and growth analytics for ads, SEO, AI search and affiliate partners. Ask what to scale, hold or stop and why, or install and verify tracking.",
   "logo": "assets/logo-antigravity.png",
   "suggestedPrompts": [

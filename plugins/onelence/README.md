@@ -42,12 +42,7 @@ New to OneLence? Create an account at [onelence.com](https://onelence.com), add 
 
 ## Install
 
-**Claude Code**
-
-```
-/plugin marketplace add Crelora/onelence-ai-plugins
-/plugin install onelence@onelence
-```
+**Claude Code**: install OneLence from the Claude plugin directory, or add the `Crelora/onelence-ai-plugins` repository as a plugin marketplace as the [Claude Code plugin docs](https://code.claude.com/docs/en/plugins/install) describe.
 
 **Cursor**: install OneLence from the Cursor Marketplace, or add this repository as a team marketplace.
 
@@ -55,9 +50,9 @@ New to OneLence? Create an account at [onelence.com](https://onelence.com), add 
 
 **Grok Build**: install OneLence from the xAI plugin marketplace.
 
-**Antigravity**: install OneLence from the Antigravity Marketplace (Customizations → Marketplace in the app, `/plugin` in the CLI), or from a clone of this repository with `agy plugin install ./plugins/onelence`.
+**Antigravity**: install OneLence from the Antigravity Marketplace (Customizations → Marketplace in the app, `/plugin` in the CLI), or install the `plugins/onelence` folder of this repository as a local plugin.
 
-**Clients that only start local servers** can use the CLI bridge pinned to a version, e.g. `npx -y onelence@0.1.1 mcp`. See the [onelence CLI](https://www.npmjs.com/package/onelence).
+**Clients that only start local servers** can use the [onelence CLI](https://www.npmjs.com/package/onelence) as a local bridge to the same server. Its npm page explains how to install and run it.
 
 ## Requirements
 

@@ -37,11 +37,7 @@ Stop and ask the user when:
 
 ## 3. Install the SDK
 
-- **With a JavaScript build:** first tell the user the exact package, version and command, for example "I'm about to run `npm install --save-exact @crelora/mark@0.5.0`". Then run it with the project's package manager:
-  - npm: `npm install --save-exact @crelora/mark@0.5.0`
-  - pnpm: `pnpm add --save-exact @crelora/mark@0.5.0`
-  - yarn: `yarn add --exact @crelora/mark@0.5.0`
-  - bun: `bun add --exact @crelora/mark@0.5.0`
+- **With a JavaScript build:** add the package `@crelora/mark` at exactly version 0.5.0 as a runtime dependency, with the project's own package manager and its exact-version option, so no version range is saved. Before you run anything, tell the user the package, the version and the command you are about to run.
 - **Without a build step** (a plain HTML site): install nothing. Use the script tag in step 4.
 
 ## 4. Initialise the SDK once
