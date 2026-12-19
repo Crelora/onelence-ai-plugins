@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.0.4
+
+- Claude plugin directory: the READMEs and the `install-tracking` skill no longer show install commands. The READMEs point to each tool's own install instructions, and the skill names the package and exact version (`@crelora/mark` 0.5.0) for the project's package manager.
+- `assets/logo.png` re-encoded losslessly (same pixels, no metadata, smaller file).
+- All manifests carry the same version.
+
 ## 1.0.3
 
 - Antigravity: a `.antigravity-plugin/plugin.json` manifest, the remote MCP server in Antigravity's `mcp_config.json` format, and a logo with the transparent margin the Antigravity Marketplace asks for.
